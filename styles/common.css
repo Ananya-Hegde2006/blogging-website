@@ -1,0 +1,175 @@
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-image: url('../images/background.jpg');
+    background-size: cover; 
+    background-repeat: no-repeat; 
+    background-attachment: fixed; 
+   
+}
+
+
+#main-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    background-color: #fff;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+
+#logo-section {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+#website-logo {
+    font-family: 'Montez', cursive;
+    font-size: 40px; 
+    color: #333;
+    margin: 0;
+}
+
+#sub-heading {
+    font-family: 'Ubuntu Mono', monospace;
+    font-size: 16px; 
+    color: #555;
+    margin: -10px 0 0 0; 
+}
+
+
+#auth-buttons {
+    display: flex;
+    gap: 10px;
+}
+
+.header-btn {
+    background-color: #007bff; 
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+    text-align: center;
+}
+
+.header-btn:hover {
+    background-color: #0056b3;
+}
+
+
+
+.modal {
+    display: none; 
+    position: fixed;
+    z-index: 10; 
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%; 
+    overflow: auto; 
+    background-color: rgba(0, 0, 0, 0.4);
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-content {
+    background-color: #fefefe;
+    padding: 30px;
+    border-radius: 8px;
+    width: 400px; /* Adjust as needed */
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+    position: relative; /* For the close button positioning */
+}
+
+.modal-content h2 {
+    text-align: center;
+    margin-top: 0;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+/* Cross button (Font Awesome Icon) */
+.close-btn {
+    color: #aaa;
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    line-height: 1; /* Aligns the icon properly */
+}
+
+.close-btn:hover,
+.close-btn:focus {
+    color: #000;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+/* Input Fields and Labels */
+.modal-content label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #444;
+}
+
+.modal-content input[type="text"],
+.modal-content input[type="password"],
+.modal-content textarea {
+    width: 95%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box; 
+    font-size: 16px;
+}
+
+.modal-content textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+
+.modal-submit-btn {
+    background-color: #28a745;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 18px;
+    width: 100%; 
+    margin-top: 10px;
+    transition: background-color 0.3s ease;
+    text-align: center;
+    display: block; 
+}
+
+.modal-submit-btn:hover {
+    background-color: #1e7e34;
+}
+
+
+#signup-prompt {
+    text-align: center;
+    margin-top: 15px;
+    font-size: 14px;
+    color: black; 
+}
+
+.switch-link {
+    color: #007bff; 
+    cursor: pointer;
+    font-weight: bold;
+}

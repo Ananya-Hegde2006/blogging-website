@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ScriBBler - Explore, Imagine, Create</title>
+    
+    <link href="https://fonts.googleapis.com/css?family=Montez&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=Ubuntu+Mono&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    
+    <link rel="stylesheet" href="styles/common.css">
+    <link rel="stylesheet" href="styles/index.css">
+</head>
+<body>
+
+    <header id="main-header">
+        <div id="logo-section">
+            <h1 id="website-logo">ScriBBler</h1>
+            <p id="sub-heading">Explore, Imagine, Create</p>
+        </div>
+        <div id="auth-buttons">
+            <button id="signup-btn" class="header-btn">Sign Up</button>
+            <button id="signin-btn" class="header-btn">Sign In</button>
+        </div>
+    </header>
+
+    <main id="homepage-content">
+        <div id="main-action-buttons">
+            <a href="bloglist.html" id="all-posts-link"><button class="main-btn">All Posts</button></a>
+            <button id="create-post-btn" class="main-btn">Create Post</button>
+        </div>
+    </main>
+
+
+    <div id="signup-modal" class="modal">
+        <div class="modal-content" id="signup-modal-content">
+            <span class="close-btn" data-modal-id="signup-modal"><i class="fas fa-times"></i></span>
+            <h2>Get Started</h2>
+            <form id="signup-form">
+                <label for="name-signup">Name</label>
+                <input type="text" id="name-signup" placeholder="Enter your name" required>
+                
+                <label for="username-signup">Username</label>
+                <input type="text" id="username-signup" placeholder="Enter your username" required>
+                
+                <label for="password-signup">Password</label>
+                <input type="password" id="password-signup" placeholder="Enter your password" required>
+                
+                <label for="confirm-password-signup">Confirm Password</label>
+                <input type="password" id="confirm-password-signup" placeholder="Re-enter your password" required>
+                
+                <button type="submit" class="modal-submit-btn">Sign Up</button>
+            </form>
+        </div>
+    </div>
+
+    <div id="signin-modal" class="modal">
+        <div class="modal-content" id="signin-modal-content">
+            <span class="close-btn" data-modal-id="signin-modal"><i class="fas fa-times"></i></span>
+            <h2>Welcome Back!</h2>
+            <form id="signin-form">
+                <label for="username-signin">Username</label>
+                <input type="text" id="username-signin" placeholder="Enter your username" required>
+                
+                <label for="password-signin">Password</label>
+                <input type="password" id="password-signin" placeholder="Enter your password" required>
+                
+                <button type="submit" class="modal-submit-btn">Sign In</button>
+            </form>
+            <p id="signup-prompt">Not a member? <span id="switch-to-signup" class="switch-link">Sign Up</span></p>
+        </div>
+    </div>
+
+    <div id="create-post-modal" class="modal">
+        <div class="modal-content" id="create-post-modal-content">
+            <span class="close-btn" data-modal-id="create-post-modal"><i class="fas fa-times"></i></span>
+            <h2>Pen Your Post</h2>
+            <form>
+                <label for="post-title">Title</label>
+                <input type="text" id="post-title" placeholder="Enter title of your post">
+                
+                <label for="post-contents">Contents</label>
+                <textarea id="post-contents" placeholder="Enter the contents of your post" rows="10"></textarea>
+                
+                <button type="button" class="modal-submit-btn">Create</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="scripts/common.js"></script>
+    <script src="scripts/index.js"></script>
+</body>
+</html>
